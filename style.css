@@ -55,6 +55,30 @@ button[disabled]{
 #timer{
     margin: 40px;
     font-size: 70px;
-    text-shadow: #000000;
- font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    width: 350px;
+    text-align: center;
+    font-variant-numeric: tabular-nums;
+}
+@media (max-width: 600px){
+
+    #timer{
+        font-size: 45px;
+        margin: 20px;
+        width: 100%;
+        text-align: center;
+        font-variant-numeric: tabular-nums;
+    }
+
+    #btns{
+        gap: 10px;
+        width: 90%;
+        justify-content: center;
+    }
+
+    .style{
+        padding: 15px 25px;
+        font-size: 18px;
+        border-radius: 20px;
+    }
+
 }
